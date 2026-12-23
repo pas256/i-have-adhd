@@ -5,7 +5,7 @@ A skill that shapes agent output for readers with ADHD: action first, numbered s
 ## Install
 
 ```bash
-cp -R skills/i-have-adhd ~/.claude/skills/
+ln -s "$PWD/skills/i-have-adhd" ~/.claude/skills/i-have-adhd
 ```
 
 Run `/i-have-adhd` to turn it on. Say "stop adhd mode" to turn it off.
